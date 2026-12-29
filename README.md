@@ -20,6 +20,8 @@ This registry enables:
 |---------|----------|---------------|--------|
 | HPP Sepolia (Testnet) | 181228 | [`networks/181228.json`](networks/181228.json) | Active |
 | HPP Mainnet | 190415 | [`networks/190415.json`](networks/190415.json) | Pending |
+| Base Sepolia (Testnet) | 84532 | [`networks/84532.json`](networks/84532.json) | Active |
+| Base | 8453 | [`networks/8453.json`](networks/8453.json) | Active |
 
 Each network file contains the complete registry (`containers`, `verifiers`, `deployments`) for that specific chain. This ensures network-level isolation — mainnet changes never affect testnet and vice versa.
 
@@ -176,7 +178,9 @@ noosphere-registry/
 ├── registry.json              # Legacy registry (backward compatibility)
 ├── networks/
 │   ├── 181228.json            # HPP Sepolia testnet registry
-│   └── 190415.json            # HPP Mainnet registry
+│   ├── 190415.json            # HPP Mainnet registry
+│   ├── 84532.json             # Base Sepolia testnet registry
+│   └── 8453.json              # Base mainnet registry
 ├── schemas/
 │   ├── container-schema.json  # Container validation schema
 │   ├── verifier-schema.json   # Verifier validation schema
